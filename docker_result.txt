@@ -1,0 +1,41 @@
+Docker Version:
+Docker version 20.10.24+dfsg1, build 297e128
+Pulling hello world image
+Using default tag: latest
+latest: Pulling from library/hello-world
+Digest: sha256:0e760fdfbc48ba8041e7c6db999bb40bfca508b4be580ac75d32c4e29d202ce1
+Status: Image is up to date for hello-world:latest
+docker.io/library/hello-world:latest
+Running hello-world image
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
+Other Docker Images listed
+REPOSITORY    TAG       IMAGE ID       CREATED       SIZE
+hello-world   latest    e2ac70e7319a   7 weeks ago   10.1kB
+All containers:
+CONTAINER ID   IMAGE         COMMAND    CREATED          STATUS                              PORTS     NAMES
+b9fe7f7e7eeb   hello-world   "/hello"   1 second ago     Exited (0) Less than a second ago             xenodochial_wiles
+ea8ab7999f3c   hello-world   "/hello"   13 seconds ago   Exited (0) 12 seconds ago                     upbeat_lovelace
+6d8abfeca535   hello-world   "/hello"   3 minutes ago    Exited (0) 3 minutes ago                      unruffled_lichterman
+d021eee25366   hello-world   "/hello"   9 minutes ago    Exited (0) 9 minutes ago                      vigorous_tesla
+c625fb366394   hello-world   "/hello"   18 hours ago     Exited (0) 18 hours ago                       musing_allen
